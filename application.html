@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Подать заявку - Филиал МГУ в г. Ереван</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/x-icon" href="imgs/favicon.ico">
+ 
+    <script>
+        window.addEventListener("scroll", function() {
+            const header = document.querySelector("header");
+
+            if (window.scrollY > 50) {
+                header.classList.add("scrolled");
+            } 
+            else {
+                header.classList.remove("scrolled");
+            }
+        });
+    </script>
+</head>
+<body>
+    <header class="application-header">
+        <div class="logopart">
+            <a href="index.html">
+                <img class="logo" src="imgs/logo.png" alt="logo">
+                <h2>Филиал МГУ в г. Ереван</h2>
+            </a>
+        </div>
+        <nav>
+            <a href="index.html#about">О филиале</a>
+            <a href="index.html#education">Образование</a>
+            <a href="index.html#contact">Контакты</a>
+        </nav>
+    </header>
+    <main> 
+        <section class="appsub">
+            <div class="appsub-header">
+                <span class="appsub-header-label">ВАШЕ БУДУЩЕЕ НАЧИНАЕТСЯ ЗДЕСЬ</span>
+                <h2>ПОДАТЬ <span>ЗАЯВКУ</span></h2>
+                <p>Заполните форму, чтобы оставить заявку на поступление в филиал Московского 
+                    государственного университета в Ереване. Мы свяжемся с вами для предоставления дополнительной информации.
+                </p>
+            </div>
+            <form>
+                <div class="form-section">
+                    <div class="form-section-title">
+                        <span>01</span><h3>Личная информация</h3>
+                    </div>
+                    <div class="forms-group">
+                        <div class="field">
+                            <label for="fullname">Ф.И.О.<span class="required" aria-hidden="true">*</span></label>
+                            <input type="text" name="fullname" id="fullname" placeholder="Введите ваше полное имя" maxlength="50" required>
+                        </div>
+                        <div class="field">
+                            <label for="email">Электронная почта<span class="required" aria-hidden="true">*</span></label>
+                            <input type="email" name="email" id="email" placeholder="Введите ваш email" required>
+                        </div>
+                        <div class="field">
+                            <label for="phone">Номер телефона <span class="optional" aria-hidden="true">(необязательно)</span></label>
+                            <input type="tel" name="phone" id="phone" placeholder="+374 (00) 000-000">
+                        </div> 
+                </div>
+                </div>
+                <div class="form-section">
+                    <div class="form-section-title">
+                        <span>02</span><h3>Информация об обучении</h3>
+                    </div>
+                    <div class="forms-group">
+                        <div class="field">
+                            <label for="faculty">Желаемое направление обучения<span class="required" aria-hidden="true">*</span></label>
+                            <select id="faculty" name="faculty" required>
+                                <option value="" disabled selected>Выберите направление</option>
+                                <option value="economics">Экономика</option>
+                                <option value="law">Юриспруденция</option>
+                                <option value="AMCS">ПМИ</option>
+                                <option value="linguistics">Лингвистика</option>
+                                <option value="IR">Международные отношения</option>
+                                <option value="SMA">ГМУ</option>
+                                <option value="journalism">Журналистика</option>
+                                <option value="undecided">Пока не определился(-ась)</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="year">В каком году вы планируете поступать?<span class="required" aria-hidden="true">*</span></label>
+                            <select id="year" name="year" required>
+                                <option value="" disabled selected>Выберите год</option>
+                                <option value="2027">2027</option>
+                                <option value="2028">2028</option>
+                                <option value="2029">2029</option>
+                                <option value="2030">2030</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-section">
+                    <div class="form-section-title">
+                        <span>03</span><h3>Дополнительная информация</h3>
+                    </div>
+                    <div class="forms-group">
+                        <div class="field">
+                            <label for="source">Откуда узнали о нашем университете?<span class="required" aria-hidden="true">*</span></label>
+                            <select id="source" name="source" required>
+                                <option value="" disabled selected>Выберите источник</option>
+                                <option value="officialsite">Официальный сайт</option>
+                                <option value="social">Социальные сети</option>
+                                <option value="recommendations">Рекомендации</option>
+                                <option value="else">Другое</option>
+                            </select>
+                        </div>
+                        <div class="field textarea">
+                            <label for="aboutme">Расскажите о себе <span class="optional" aria-hidden="true">(необязательно)</span></label>
+                            <textarea name="aboutme" id="aboutme" rows="5" placeholder="Расскажите о своих интересах, целях, достижениях или причинах, по которым вы хотите поступить в МГУ.."></textarea>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-submit">
+                    <p>Мы свяжемся с вами в ближайшее время для уточнения деталей вашей заявки.</p>
+                    <button type="submit">ОТПРАВИТЬ</button>
+                </div>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-logopart">
+            <h2>Филиал МГУ в г. Ереван</h2>
+            <p>
+                Филиал Московского государственного университета имени М. В. Ломоносова
+            </p>
+        </div>
+        <div class="footer-links-container">
+            <div class="footer-links">
+                <h3>ИНФОРМАЦИЯ</h3>
+                <a href="index.html#hero">Главная</a>
+                <a href="index.html#about">О филиале</a>
+                <a href="index.html#education">Образование</a>
+            </div>
+            <div class="footer-links">
+                <h3>СВЯЗЬ</h3>
+                <a href="index.html#contact">Контакты</a>
+                <a href="https://www.instagram.com/msu.yerevan/" target="_blank">Instagram</a>
+                <a href="https://www.facebook.com/msuyerevan/" target="_blank">Facebook</a>
+            </div>
+        </div>
+        <div class="footer-description">
+            <p>Фотографии, на сайте, взяты с <a href="https://msu.am" target="_blank">msu.am.</a></p>
+            <p>Автор: Айк Хачатрян.</p>
+        </div>
+    </footer>
+</body>
+</html>

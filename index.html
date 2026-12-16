@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Филиал МГУ в г. Ереван</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/x-icon" href="imgs/favicon.ico">
+
+    <script>
+        window.addEventListener("scroll", function() {
+            const header = document.querySelector("header");
+
+            if (window.scrollY > 50) {
+                header.classList.add("scrolled");
+            } 
+            else {
+                header.classList.remove("scrolled");
+            }
+        });
+    </script>
+</head>
+<body>
+    <header>
+        <div class="logopart">
+            <a href="index.html">
+                <img class="logo" src="imgs/logo.png" alt="logo">
+                <h2>Филиал МГУ в г. Ереван </h2>
+            </a>
+        </div>
+        <nav>
+            <a href="application.html">Подать заявку</a>
+            <a href="#about">О филиале</a>
+            <a href="#education">Образование</a>
+            <a href="#contact">Контакты</a>
+        </nav>
+    </header>
+    <main>
+        <section class="hero" id="hero">
+            <div class="hero-content">
+                <p>Филиал МГУ в Ереване</p>
+                <h1>ЗНАНИЯ.<br><span>НАУКА.</span><br>БУДУЩЕЕ.</h1>
+                <div class="hero-buttons">
+                    <a href="#about" class="btn btn-background">УЗНАТЬ О ФИЛИАЛЕ</a>
+                    <a href="application.html" class="btn btn-outline">ПОДАТЬ ЗАЯВКУ</a>
+                </div>
+            </div>
+        </section>
+        <section class="about" id="about">
+            <div class="about-content">
+                <h2>ОТКРЫВАЕМ<br><span>МИР</span> ЗНАНИЙ</h2>
+                <p class="about-description">
+                    Филиал Московского государственного университета имени М. В. Ломоносова в городе Ереване — пространство академического развития, научного поиска и новых возможностей.
+                    <br><br>
+                    Мы стремимся создавать образовательную среду, в которой студенты получают фундаментальные знания, развивают критическое мышление и готовятся к профессиональным достижениям.
+                    <br><br>
+                    Сочетая академические традиции МГУ с современными образовательными подходами, мы открываем новые перспективы для будущих поколений.
+                </p>
+                <hr>
+                <p class="tagline">Традиции. Знания. <span>Будущее.</span></p>
+            </div>
+            <img src="imgs/about.jpg" alt="photo">
+        </section>
+        <section class="education" id="education">
+            <div class="education-header">
+                <h2>ОБРАЗОВАНИЕ <span>У НАС</span></h2>
+
+                <p>
+                    Образование — основа профессионального и личностного развития. 
+                    Мы стремимся создавать условия для получения фундаментальных знаний, 
+                    развития научного мышления и подготовки будущих специалистов.
+                </p>
+            </div>
+            <div class="education-cards">
+                <div class="education-card">
+                    <svg class="card-icon" xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graduation-cap preview-icon"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg>
+                    <h3>ДИПЛОМ<br>МГУ</h3>
+                    <p>
+                        Возможность получить диплом Московского государственного 
+                        университета имени М. В. Ломоносова, обучаясь в Ереване.
+                    </p>
+                </div>
+                <div class="education-card">
+                    <svg class="card-icon" xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-landmark preview-icon"><path d="M10 18v-7"/><path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M3 22h18"/><path d="M6 18v-7"/></svg>
+                    <h3>ОБРАЗОВАНИЕ<br>В ЕРЕВАНЕ</h3>
+                    <p>Возможность получить образование по программам МГУ, не покидая Армению.</p>
+                </div>
+                <div class="education-card">
+                    <svg class="card-icon" xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin preview-icon"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+                    <h3>АКАДЕМИЧЕСКИЕ<br>ТРАДИЦИИ</h3>
+                    <p>
+                        Образовательные стандарты и фундаментальный академический 
+                        подход одного из ведущих университетов России.
+                    </p>
+                </div>
+                <div class="education-card">
+                    <svg class="card-icon" xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users preview-icon"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></svg>
+                    <h3>СТУДЕНЧЕСКАЯ <br>ЖИЗНЬ</h3>
+                    <p>Новые знакомства, академические мероприятия и студенческие инициативы.</p>
+                </div>
+            </div>
+        </section>
+        <section class="contact" id="contact">
+            <div class="contact-info">
+                <p class="contact-label">СВЯЗЬ С НАМИ</p>
+                <h2>БУДЕМ РАДЫ<br><span>ВАШЕМУ</span><br>ОБРАЩЕНИЮ.</h2>
+                <p class="contact-text">
+                    Хотите узнать больше о филиале, образовательных возможностях или процессе поступления? 
+                    Свяжитесь с нами — мы будем рады ответить на ваши вопросы и 
+                    предоставить необходимую информацию.
+                </p>
+                <div class="contact-details">
+                    <div>
+                        <h4>ЭЛ.ПОЧТА:</h4>
+                        <a href="mailto:office@msu.am">office@msu.am</a>
+                    </div>
+                    <div>
+                        <h4>ТЕЛ:</h4>
+                        <a href="tel:+37412900100">+374 12 900 100</a>
+                    </div>
+                    <div>
+                        <h4>АДРЕС:</h4>
+                        <p>17 Vardanants St, Yerevan 0025</p>
+                    </div>
+                    <div>
+                        <h4>МЫ В СОЦИАЛЬНЫХ СЕТЯХ</h4>
+                        <p>
+                            <a href="https://www.instagram.com/msu.yerevan/" target="_blank">Instagram</a> · 
+                            <a href="https://www.facebook.com/msuyerevan/" target="_blank">Facebook</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-mapcontainer">
+                <iframe src=
+                    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4311.305544737138!2d44.51842034770092!3d40.174496478446656!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x406abcf37fde797f%3A0x1949dbdaadd83211!2z0KTQuNC70LjQsNC7INCc0JPQoyDQuNC80LXQvdC4INCb0L7QvNC-0L3QvtGB0L7QstCwINCyINCz0L7RgNC-0LTQtSDQldGA0LXQstCw0L0!5e0!3m2!1sru!2sam!4v1797346214451!5m2!1sru!2sam" 
+                        loading="lazy" referrerpolicy="strict-origin-when-cross-origin"> 
+                </iframe>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-logopart">
+            <h2>Филиал МГУ в г. Ереван</h2>
+            <p>
+                Филиал Московского государственного университета имени М. В. Ломоносова
+            </p>
+        </div>
+        <div class="footer-links-container">
+            <div class="footer-links">
+                <h3>ИНФОРМАЦИЯ</h3>
+                <a href="#hero">Главная</a>
+                <a href="#about">О филиале</a>
+                <a href="#education">Образование</a>
+            </div>
+            <div class="footer-links">
+                <h3>СВЯЗЬ</h3>
+                <a href="application.html">Подать заявку</a>
+                <a href="#contact">Контакты</a>
+                <a href="https://www.instagram.com/msu.yerevan/" target="_blank">Instagram</a>
+                <a href="https://www.facebook.com/msuyerevan/" target="_blank">Facebook</a>
+            </div>
+        </div>
+        <div class="footer-description">
+            <p>Фотографии, на сайте, взяты с <a href="https://msu.am" target="_blank">msu.am.</a></p>
+            <p>Автор: Айк Хачатрян.</p>
+        </div>
+    </footer>
+</body>
+</html>
