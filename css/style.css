@@ -207,7 +207,7 @@ hr {
     min-height: 90dvh;
     background-color: #050505;
     align-content: center;
-    padding: 100px 15%;
+    padding: 4% 15%;
 }
 
 .education-header {
@@ -277,7 +277,7 @@ hr {
 
 .contact {
     min-height: 100vh;
-    padding: 100px 15%;
+    padding: 4% 15%;
     background-color: #111111;
     display: flex;
     justify-content: space-between;
