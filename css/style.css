@@ -85,7 +85,7 @@ nav a:hover {
     background-attachment: fixed;
     display: flex;
     align-items: center;
-    padding: 0 15%;
+    padding: 250px 15%;
 }
 
 .hero-content {
@@ -155,7 +155,7 @@ nav a:hover {
     min-height: 100dvh;
     align-items: center;
     justify-content: space-between;
-    padding: 0 15%;
+    padding: 100px 15%;
 }
 
 .about-content {
@@ -207,7 +207,7 @@ hr {
     min-height: 90dvh;
     background-color: #050505;
     align-content: center;
-    padding: 0 15%;
+    padding: 100px 15%;
 }
 
 .education-header {
@@ -277,7 +277,7 @@ hr {
 
 .contact {
     min-height: 100vh;
-    padding: 0 15%;
+    padding: 100px 15%;
     background-color: #111111;
     display: flex;
     justify-content: space-between;
@@ -592,7 +592,10 @@ footer {
         font-size: 13px;
     }
 
-    .hero,
+    .hero {
+        padding: 250px 5%;
+    }
+    
     .about,
     .education,
     .contact,
@@ -663,7 +666,7 @@ footer {
     }
 
     .hero {
-        padding: 0 5%;
+        padding: 250px 5%;
     }
 
     .hero-content p {
