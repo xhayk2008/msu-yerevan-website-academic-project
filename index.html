@@ -7,28 +7,18 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="icon" type="image/x-icon" href="imgs/favicon.ico">
 
-    <script>
-        window.addEventListener("scroll", function() {
-            const header = document.querySelector("header");
-
-            if (window.scrollY > 50) {
-                header.classList.add("scrolled");
-            } 
-            else {
-                header.classList.remove("scrolled");
-            }
-        });
-    </script>
+    <script src="js/navigation.js" defer></script>
 </head>
 <body>
     <header>
         <div class="logopart">
             <a href="index.html">
-                <img class="logo" src="imgs/logo.png" alt="logo">
-                <h2>Филиал МГУ в г. Ереван </h2>
+                <img class="logo" src="imgs/logo.png" alt="" width="70" height="70">
+                <span>Филиал МГУ в г. Ереван</span>
             </a>
         </div>
-        <nav>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Открыть меню"><span></span><span></span><span></span></button>
+        <nav id="site-navigation" aria-label="Основная навигация">
             <a href="application.html">Подать заявку</a>
             <a href="#about">О филиале</a>
             <a href="#education">Образование</a>
@@ -59,7 +49,7 @@
                 <hr>
                 <p class="tagline">Традиции. Знания. <span>Будущее.</span></p>
             </div>
-            <img src="imgs/about.jpg" alt="photo">
+            <img src="imgs/about.jpg" alt="Здание филиала МГУ в Ереване" loading="lazy" decoding="async">
         </section>
         <section class="education" id="education">
             <div class="education-header">
@@ -132,7 +122,7 @@
                 </div>
             </div>
             <div class="contact-mapcontainer">
-                <iframe src=
+                <iframe title="Карта расположения филиала МГУ в Ереване" src=
                     "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4311.305544737138!2d44.51842034770092!3d40.174496478446656!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x406abcf37fde797f%3A0x1949dbdaadd83211!2z0KTQuNC70LjQsNC7INCc0JPQoyDQuNC80LXQvdC4INCb0L7QvNC-0L3QvtGB0L7QstCwINCyINCz0L7RgNC-0LTQtSDQldGA0LXQstCw0L0!5e0!3m2!1sru!2sam!4v1797346214451!5m2!1sru!2sam" 
                         loading="lazy" referrerpolicy="strict-origin-when-cross-origin"> 
                 </iframe>
